@@ -1,15 +1,32 @@
-# Litera — Russian-language book files
+# Litera — русскоязычные книжные издания
 
-Public downloads for Russian-language editions in the Litera catalogue.
+Этот открытый репозиторий предназначен только для книжных изданий, фактический текст которых написан на русском языке. Категория определяется языком текста издания, а не языком интерфейса сайта Litera.
 
-## Rules
-- Store book binaries as GitHub Release assets, not as ordinary Git history files.
-- Upload only works and specific editions cleared for redistribution in the Republic of Uzbekistan.
-- Check modern translations, illustrations, introductions, annotations, typography/layout, and editorial material separately from the underlying work.
-- Preserve the source text, title, language, author attribution, and edition provenance.
-- Keep Litera application code, databases, settings, user data, and secrets out of this repository.
+## Граница репозитория
 
-## Asset URL
-`https://github.com/Litera-live/Litera--/releases/download/TAG/FILENAME.epub`
+- В Git-ветке хранятся инструкции и документация каталога.
+- Книги и материалы конкретных изданий публикуются как assets GitHub Releases, а не добавляются в обычную историю Git.
+- Сюда помещаются только русскоязычные издания. Англоязычные файлы находятся в [Litera-books](https://github.com/Litera-live/Litera-books), узбекоязычные — в [Litera-kitoblari](https://github.com/Litera-live/Litera-kitoblari).
+- Обложка, скан, приложение, исходная транскрипция или лицензионное уведомление, относящиеся к конкретному изданию, размещаются вместе с ним в соответствующей языковой категории — только после проверки права на распространение именно этого материала.
+- Код приложения Litera, базы данных, настройки, секреты, пользовательские загрузки и закрытые данные здесь запрещены.
 
-No book assets have been published yet.
+## Опубликованные релизы
+
+| Релиз | Дата | Состав и актуальность |
+| --- | --- | --- |
+| [litera-readable-v2-2026-12-26](https://github.com/Litera-live/Litera--/releases/tag/litera-readable-v2-2026-12-26) | 26 декабря 2026 | Два исправленных EPUB: «Мёртвые души» и «Преступление и наказание». Сохранены структура текста, навигация, атрибуция источника и условия CC BY-SA 4.0. |
+| [litera-catalog-2026-12-26](https://github.com/Litera-live/Litera--/releases/tag/litera-catalog-2026-12-26) | 26 декабря 2026 | Актуальный PDF-файл издания «Евгений Онегин» 1837 года. Два EPUB из этого старого релиза помечены как SUPERSEDED — DO NOT USE; для них используйте исправленный релиз v2. |
+
+Таким образом, актуальные русскоязычные файлы — два EPUB из v2 и один PDF из первоначального релиза. Старые версии EPUB сохранены только для исторической проверки и не должны использоваться каталогом.
+
+## Прямая ссылка на файл
+
+Используйте прямую ссылку на asset со страницы соответствующего релиза:
+
+https://github.com/Litera-live/Litera--/releases/download/TAG/FILENAME
+
+Ссылка на страницу релиза не является ссылкой на сам файл. Перед повторным использованием проверьте точный asset, SHA-256, источник, лицензионные уведомления, территорию действия и право на распространение каждого включённого компонента.
+
+## Правило публикации
+
+Публичный GitHub Release доступен всем. Нельзя загружать издание только потому, что его текст или похожий файл найден в интернете. Отдельно проверяйте перевод, редакцию, предисловие, комментарии, обложку, иллюстрации, сканы и иные включённые материалы. При неполных или спорных правах файл не публикуется.
