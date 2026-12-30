@@ -31,3 +31,9 @@
 - [Бахчисарайский фонтан — литературный текст Пушкина](https://github.com/Litera-live/Litera--/releases/tag/litera-pushkin-bakhchisaray-2026-12-31).
 - Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
 - Источник: цифровой свидетель ФЭБ, издание 1937 года. Публикуется исходный текст Пушкина, без оформления и постороннего редакционного аппарата сайта ФЭБ.
+
+## Новое опубликованное издание — 31 декабря 2026 года
+
+- [А. П. Чехов, «Егерь» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-the-huntsman-2026-12-31).
+- Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
+- Текст Wikisource распространяется по CC BY-SA 4.0; атрибуция, ссылка на лицензию и сведения об изменениях сохранены.
