@@ -37,3 +37,9 @@
 - [А. П. Чехов, «Егерь» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-the-huntsman-2026-12-31).
 - Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
 - Текст Wikisource распространяется по CC BY-SA 4.0; атрибуция, ссылка на лицензию и сведения об изменениях сохранены.
+
+## Новое опубликованное издание — 31 декабря 2026 года
+
+- [А. П. Чехов, «Старый дом» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-the-old-house-2026-12-31).
+- Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
+- Wikisource-транскрипция и форматирование Litera распространяются под CC BY-SA 4.0; указаны авторство, источник и изменения.
