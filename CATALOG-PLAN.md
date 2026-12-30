@@ -43,3 +43,9 @@
 - [А. П. Чехов, «Старый дом» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-the-old-house-2026-12-31).
 - Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
 - Wikisource-транскрипция и форматирование Litera распространяются под CC BY-SA 4.0; указаны авторство, источник и изменения.
+
+## Новое опубликованное издание — 31 декабря 2026 года
+
+- [А. П. Чехов, «Анна на шее» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31).
+- Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
+- Транскрипция Wikisource и форматирование Litera распространяются по CC BY-SA 4.0; атрибуция, источник и изменения указаны.
