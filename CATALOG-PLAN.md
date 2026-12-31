@@ -49,3 +49,9 @@
 - [А. П. Чехов, «Анна на шее» — русский оригинальный текст](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31).
 - Состав: EPUB, TXT, оригинальная обложка Litera, SOURCE-AND-RIGHTS.md, RELEASE-NOTES.md и SHA256SUMS.txt.
 - Транскрипция Wikisource и форматирование Litera распространяются по CC BY-SA 4.0; атрибуция, источник и изменения указаны.
+
+## Новые опубликованные издания — 31 декабря 2026 года
+
+- [А. П. Чехов, «Горе»](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-woe-2026-12-31): EPUB, TXT, оригинальная обложка Litera, сведения об источнике и правах, SHA256.
+- [А. П. Чехов, «Ванька»](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-vanka-2026-12-31): EPUB, TXT, оригинальная обложка Litera, сведения об источнике и правах, SHA256.
+- Транскрипции Wikisource и форматирование Litera распространяются под CC BY-SA 4.0 с атрибуцией и указанием изменений.

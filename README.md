@@ -56,3 +56,8 @@ https://github.com/Litera-live/Litera--/releases/download/TAG/FILENAME
 ## Новое трёхъязычное произведение — 31 декабря 2026 года
 
 Опубликован русский оригинальный текст рассказа А. П. Чехова **«Анна на шее»**: [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31). Источник — закреплённая редакция Wikisource oldid 5320963; первая публикация состоялась в 1895 году. Транскрипционный слой и форматирование Litera распространяются под CC BY-SA 4.0 с указанием автора, источника, лицензии и изменений. Релиз включает EPUB, TXT, оригинальную обложку Litera, source/rights notes, release notes и SHA-256.
+
+## Новые трёхъязычные произведения — 31 декабря 2026 года
+
+- А. П. Чехов, **«Горе»**: [релиз](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-woe-2026-12-31). Оригинальный русский текст; транскрипция Wikisource и форматирование Litera — CC BY-SA 4.0.
+- А. П. Чехов, **«Ванька»**: [релиз](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-vanka-2026-12-31). Оригинальный русский текст; первая публикация 25 декабря 1886 года; транскрипция Wikisource — CC BY-SA 4.0.
