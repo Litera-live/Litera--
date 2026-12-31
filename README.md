@@ -61,3 +61,7 @@ https://github.com/Litera-live/Litera--/releases/download/TAG/FILENAME
 
 - А. П. Чехов, **«Горе»**: [релиз](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-woe-2026-12-31). Оригинальный русский текст; транскрипция Wikisource и форматирование Litera — CC BY-SA 4.0.
 - А. П. Чехов, **«Ванька»**: [релиз](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-vanka-2026-12-31). Оригинальный русский текст; первая публикация 25 декабря 1886 года; транскрипция Wikisource — CC BY-SA 4.0.
+
+## Новое трёхъязычное произведение — 31 декабря 2026 года
+
+Опубликован русский оригинальный текст А. П. Чехова **«Супруга»**: [litera-chekhov-the-helpmate-2026-12-31](https://github.com/Litera-live/Litera--/releases/tag/litera-chekhov-the-helpmate-2026-12-31). Wikisource указывает первую публикацию в сборнике «Почин» (Москва, 1895, страницы 279–285) и источник 1977 года (том 8, страницы 92–99). Транскрипция и форматирование Litera распространяются под CC BY-SA 4.0 с указанием источника и изменений.
